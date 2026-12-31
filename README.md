@@ -1,6 +1,6 @@
 # How much does a two-pixel shift affect digit recognition?
 
-*Team project · Machine learning · Python and PyTorch*
+*Python · PyTorch · MNIST · Team project*
 
 A fully connected network scored slightly higher on the original MNIST test images. Moving the same digits two pixels to the right reversed the ranking.
 
@@ -37,7 +37,7 @@ The original run used a custom stratified split of the combined MNIST data. The 
 
 ## Run the notebook
 
-The notebook also covers decision trees, categorical Naive Bayes, random forests and AdaBoost. Place UCI Mushroom data (agaricus-lepiota.data) and Titanic training data (train.csv) beside the notebook. Adult and MNIST require network access on first use. Results above come from the original coursework run. Run cells in order to regenerate plots and outputs.
+The notebook also covers decision trees, categorical Naive Bayes, random forests and AdaBoost. Place UCI Mushroom data (agaricus-lepiota.data) and Titanic training data (train.csv) beside the notebook. Adult and MNIST require network access on first use. The reported results come from the original notebook run. Run cells in order to regenerate plots and outputs.
 
     python -m pip install -r requirements.txt
     jupyter lab experiments.ipynb
