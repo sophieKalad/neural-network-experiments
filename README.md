@@ -29,6 +29,12 @@ The training schedules differed. The fully connected model trained for 10 epochs
 
 Match the training schedules, repeat each run with several random seeds, and test shifts in all four directions. Report the average drop and its variation across runs, separating images that lose foreground pixels from those that stay intact.
 
+## MNIST · Fully connected network
+
+![Test set confusion matrix](results/confusion-matrix.png)
+
+The original run used a custom stratified split of the combined MNIST data. The test set contained 10,500 images.
+
 ## Run the notebook
 
 The notebook also covers decision trees, categorical Naive Bayes, random forests and AdaBoost. Place UCI Mushroom data (agaricus-lepiota.data) and Titanic training data (train.csv) beside the notebook. Adult and MNIST require network access on first use. Results above come from the original coursework run. Run cells in order to regenerate plots and outputs.
